@@ -1,4 +1,6 @@
 package com.timotheus.matchmaking.match;
 
-public class MatchState {
+public enum MatchState {
+    CREATED,
+    STARTING
 }
